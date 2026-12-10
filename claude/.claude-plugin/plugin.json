@@ -1,5 +1,6 @@
 {
   "name": "agentruf",
+  "displayName": "agentruf",
   "version": "1.0.0",
   "description": "Deutsche Telefonnummern für KI-Agenten: Telefon-Agent anlegen, Nummer holen, Anrufe und Zusammenfassungen ansehen. Anmeldung per E-Mail-Code, kein API-Schlüssel nötig.",
   "author": {
@@ -8,6 +9,7 @@
     "url": "https://agentruf.de"
   },
   "homepage": "https://agentruf.de/anleitung/claude-code-telefon-mcp",
+  "repository": "https://github.com/Lucaasdasd/agentruf",
   "license": "MIT",
   "keywords": [
     "telefon",

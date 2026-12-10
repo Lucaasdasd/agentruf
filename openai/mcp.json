@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "agentruf": {
+      "type": "streamable-http",
+      "url": "https://api.agentruf.de/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.agentruf.de/oauth/authorize",
+            "tokenUrl": "https://api.agentruf.de/oauth/token",
+            "registrationUrl": "https://api.agentruf.de/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

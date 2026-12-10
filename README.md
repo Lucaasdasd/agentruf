@@ -28,7 +28,7 @@ codex plugin marketplace add Lucaasdasd/agentruf
 ```
 
 Danach im Plugin-Verzeichnis den Marktplatz „agentruf“ wählen und das Plugin installieren. Die
-Anmeldung läuft wie bei Claude per E-Mail-Code. Das Codex-Plugin liegt im Ordner `openai/`.
+Anmeldung läuft wie bei Claude per E-Mail-Code. Das Codex-Plugin liegt im Ordner `openai/`, das Claude-Code-Plugin in `claude/`.
 
 ## Was geht
 

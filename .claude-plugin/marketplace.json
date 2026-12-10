@@ -1,0 +1,12 @@
+{
+  "name": "agentruf",
+  "owner": { "name": "agentruf", "email": "luca@agentruf.de" },
+  "metadata": { "description": "Plugins von agentruf: Telefonnummern für KI-Agenten in Deutschland." },
+  "plugins": [
+    {
+      "name": "agentruf",
+      "source": "./",
+      "description": "Deutsche Telefonnummern für KI-Agenten, per MCP mit Anmeldung per E-Mail-Code."
+    }
+  ]
+}

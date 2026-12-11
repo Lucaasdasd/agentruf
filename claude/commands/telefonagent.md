@@ -3,7 +3,7 @@ description: Telefonagent mit deutscher Nummer einrichten, in einem Rutsch
 argument-hint: "[wofür, z. B. Praxis Dr. Sommer, Terminwünsche aufnehmen, Vorwahl 0841]"
 ---
 
-Ich möchte eine deutsche Telefonnummer mit KI-Telefonagent von agentruf. Wofür: $ARGUMENTS
+Ich möchte eine deutsche Telefonnummer mit KI-Telefonagent von agentruf. Wofür und mit welcher Vorwahl, steht am Ende dieser Nachricht (falls ich es dazugeschrieben habe).
 
 Richte bitte alles für mich ein, mit den agentruf-Werkzeugen und ohne dass ich etwas technisch machen muss:
 

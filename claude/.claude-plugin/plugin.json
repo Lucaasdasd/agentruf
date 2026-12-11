@@ -1,7 +1,7 @@
 {
   "name": "agentruf",
   "displayName": "agentruf",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Deutsche Telefonnummern für KI-Agenten: Telefon-Agent anlegen, Nummer holen, Anrufe und Zusammenfassungen ansehen. Anmeldung mit der E-Mail-Adresse, kein API-Schlüssel nötig.",
   "author": {
     "name": "agentruf",

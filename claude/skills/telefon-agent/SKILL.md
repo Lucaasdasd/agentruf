@@ -5,9 +5,9 @@ description: Richtet mit agentruf einen deutschsprachigen Telefon-Agenten mit ei
 
 # Telefon-Agent mit agentruf einrichten
 
-agentruf gibt KI-Agenten deutsche Telefonnummern. Die Werkzeuge kommen vom MCP-Server `agentruf`
-(`https://api.agentruf.de/mcp`). Beim ersten Aufruf meldet sich der Nutzer im Browser mit seiner
-E-Mail-Adresse an; danach sind die Werkzeuge verfügbar.
+agentruf gibt KI-Agenten deutsche Telefonnummern. Die Werkzeuge kommen vom MCP-Server agentruf, den
+dieses Plugin einbindet. Beim ersten Aufruf meldet sich der Nutzer im Browser mit seiner E-Mail-Adresse
+an; danach sind die Werkzeuge verfügbar.
 
 ## Ablauf
 

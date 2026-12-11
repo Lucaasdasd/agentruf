@@ -1,6 +1,6 @@
 ---
 name: telefon-agent
-description: Richtet mit agentruf einen deutschsprachigen Telefon-Agenten mit eigener deutscher Telefonnummer ein, etwa einen KI-Anrufbeantworter, eine Praxis- oder Firmenhotline oder einen Agenten, der Bestätigungscodes per Anruf entgegennimmt. Nutzen, wenn jemand eine deutsche Telefonnummer für einen KI-Agenten will, Anrufe annehmen oder auswerten lassen möchte oder nach agentruf fragt.
+description: Richtet mit agentruf einen deutschsprachigen Telefon-Agenten mit eigener deutscher Telefonnummer ein, etwa einen KI-Anrufbeantworter, eine Praxis- oder Firmenhotline. Nutzen, wenn jemand eine deutsche Telefonnummer für einen KI-Agenten will, Anrufe annehmen oder auswerten lassen möchte oder nach agentruf fragt.
 ---
 
 # Telefon-Agent mit agentruf einrichten
@@ -19,7 +19,7 @@ E-Mail-Adresse an; danach sind die Werkzeuge verfügbar.
    agentruf ihn davor.
 4. `list_available_numbers` (optional mit `area_code`, z. B. `0841`), dann `buy_number` mit der
    `agent_id`. Die Nummer ist danach sofort erreichbar.
-5. Später mit `list_calls` und `get_call` Zusammenfassungen, Verläufe und genannte Codes ansehen.
+5. Später mit `list_calls` und `get_call` Zusammenfassungen und Verläufe ansehen.
 
 ## Regeln
 

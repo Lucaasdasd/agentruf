@@ -3,7 +3,9 @@
 Deutsche Telefonnummern für KI-Agenten. Das Plugin bindet den MCP-Server von
 [agentruf](https://agentruf.de) ein und bringt eine kurze Anleitung für den Agenten mit.
 
-agentruf ist im Aufbau. Ist gerade keine Nummer frei, sagt agentruf das.
+agentruf ist im Aufbau. Ist keine Nummer sofort frei, kommt ein Link: Dort lädst du Ausweis und
+Adressnachweis hoch (etwa 3 Minuten), dann läuft die Nummer auf deinen Namen. Sobald sie aktiv ist,
+kommt eine Mail.
 
 ## Claude Code
 
@@ -34,6 +36,18 @@ Anmeldung läuft wie bei Claude mit der E-Mail-Adresse. Das Codex-Plugin liegt i
 
 Telefon-Agent anlegen, deutsche Nummer holen, Anrufe mit Zusammenfassung und Verlauf ansehen.
 Ausgehende Anrufe sind pro Konto freizuschalten und nur für erwartete Anrufe gedacht.
+
+## Befehle im Chat
+
+| Befehl | Was passiert |
+|---|---|
+| `/agentruf:telefonagent Praxis Dr. Sommer, Vorwahl 0841` | Agent anlegen und Nummer holen, in einem Rutsch |
+| `/agentruf:anrufe heute` | Letzte Anrufe zusammengefasst, Rückrufe zuerst |
+| `/agentruf:stand` | Nummern, Agenten und laufende Nummernanträge |
+| `/agentruf:agent-anpassen freitags ab 12 Uhr geschlossen` | Begrüßung, Anweisungen oder Stimme ändern |
+
+In Claude.ai und ChatGPT bringt der agentruf-Connector dieselben Befehle mit. Einfach schreiben, was
+man will, geht genauso.
 
 ## Was die Werkzeuge ändern können
 

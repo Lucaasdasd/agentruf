@@ -11,7 +11,7 @@
     {
       "name": "agentruf",
       "source": "./claude",
-      "description": "Deutsche Telefonnummern für KI-Agenten, per MCP mit Anmeldung per E-Mail-Code."
+      "description": "Deutsche Telefonnummern für KI-Agenten, per MCP mit Anmeldung über die E-Mail-Adresse."
     }
   ]
 }

@@ -1,36 +1,29 @@
 # agentruf für Claude Code
 
-Deutsche Telefonnummern für KI-Agenten. Das Plugin bindet den MCP-Server von
-[agentruf](https://agentruf.de) ein und bringt eine kurze Anleitung für Claude mit: Telefon-Agent
-anlegen, deutsche Nummer holen, Anrufe mit Zusammenfassung und Verlauf ansehen.
+Deutsche Telefonnummern für KI-Agenten. Das Plugin bindet den MCP-Server von agentruf ein und bringt eine
+kurze Anleitung für Claude mit: Telefon-Agent anlegen, deutsche Nummer holen, Anrufe mit Zusammenfassung
+und Verlauf ansehen.
 
 agentruf ist im Aufbau. Ist keine Nummer sofort frei, kommt ein Link: Dort lädst du Ausweis und
 Adressnachweis hoch (etwa 3 Minuten), dann läuft die Nummer auf deinen Namen. Sobald sie aktiv ist,
 kommt eine Mail.
 
-## Installieren
+## Anmelden
 
-```bash
-claude plugin marketplace add Lucaasdasd/agentruf
-claude plugin install agentruf@agentruf
-```
-
-Danach in Claude Code `/mcp` öffnen, agentruf wählen und im Browser mit der E-Mail-Adresse anmelden.
-Ein API-Schlüssel ist nicht nötig.
+Beim ersten Mal in Claude Code im MCP-Menü agentruf wählen und im Browser mit der E-Mail-Adresse
+anmelden. Ein API-Schlüssel ist nicht nötig.
 
 Ausgehende Anrufe sind pro Konto freizuschalten und nur für erwartete Anrufe gedacht.
 
 ## Befehle im Chat
 
-| Befehl | Was passiert |
-|---|---|
-| `/agentruf:telefonagent Praxis Dr. Sommer, Vorwahl 0841` | Agent anlegen und Nummer holen, in einem Rutsch |
-| `/agentruf:anrufe heute` | Letzte Anrufe zusammengefasst, Rückrufe zuerst |
-| `/agentruf:stand` | Nummern, Agenten und laufende Nummernanträge |
-| `/agentruf:agent-anpassen freitags ab 12 Uhr geschlossen` | Begrüßung, Anweisungen oder Stimme ändern |
+- **telefonagent**, dahinter kurz wofür (zum Beispiel „Praxis Dr. Sommer, Vorwahl 0841“): Agent anlegen
+  und Nummer holen, in einem Rutsch.
+- **anrufe**, optional mit Zeitraum: letzte Anrufe zusammengefasst, Rückrufe zuerst.
+- **stand**: Nummern, Agenten und laufende Nummernanträge.
+- **agent-anpassen**, dahinter die Änderung: Begrüßung, Anweisungen oder Stimme ändern.
 
-In Claude.ai und ChatGPT bringt der agentruf-Connector dieselben Befehle mit. Einfach schreiben, was
-man will, geht genauso.
+Einfach schreiben, was man will, geht genauso.
 
 ## Was die Werkzeuge ändern können
 
@@ -52,8 +45,3 @@ Jeder Anruf beginnt mit einer Begrüßung, die sagt, dass eine KI spricht und da
 wird. Fehlt das in einer eigenen Begrüßung, ergänzt agentruf es, und der Anrufer kann nicht
 hineinreden. Audio wird nicht aufgezeichnet. Verlauf und Zusammenfassung liegen im Konto und werden nach
 30 Tagen gelöscht.
-
-Anleitung: https://agentruf.de/anleitung/claude-code-telefon-mcp
-Datenschutz: https://agentruf.de/datenschutz
-Nutzungsbedingungen: https://agentruf.de/nutzungsbedingungen
-Kontakt: luca@agentruf.de

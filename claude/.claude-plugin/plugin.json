@@ -5,7 +5,6 @@
   "description": "Deutsche Telefonnummern für KI-Agenten: Telefon-Agent anlegen, Nummer holen, Anrufe und Zusammenfassungen ansehen. Anmeldung mit der E-Mail-Adresse, kein API-Schlüssel nötig.",
   "author": {
     "name": "agentruf",
-    "email": "luca@agentruf.de",
     "url": "https://agentruf.de"
   },
   "homepage": "https://agentruf.de/anleitung/claude-code-telefon-mcp",

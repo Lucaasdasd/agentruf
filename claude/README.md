@@ -18,6 +18,27 @@ Ein API-Schlüssel ist nicht nötig.
 
 Ausgehende Anrufe sind pro Konto freizuschalten und nur für erwartete Anrufe gedacht.
 
+## Was die Werkzeuge ändern können
+
+- `make_call` ruft von deiner Nummer aus wirklich an, und zwar die Nummer, die du angibst. Das geht erst,
+  wenn ausgehende Anrufe für dein Konto freigeschaltet sind.
+- `buy_number` holt eine Nummer für dein Konto. Ist keine frei, startet ein Antrag: Du lädst Ausweis und
+  Adressnachweis auf einer verlinkten Seite hoch.
+- `release_number` gibt eine Nummer zurück. Sie ist sofort nicht mehr erreichbar und kommt nicht zurück.
+- `delete_agent` löscht einen Agenten, mit dem keine Nummer mehr verbunden ist.
+- `create_agent` und `update_agent` können Webhook-Adressen setzen. agentruf schickt dann nach jedem
+  Anruf den Bericht (Zusammenfassung, Verlauf) dorthin, mit `agent_url` das laufende Gespräch an deinen
+  eigenen Agenten.
+
+Kein Werkzeug bezahlt etwas oder ändert Zugriffsrechte.
+
+## Anrufer werden informiert
+
+Jeder Anruf beginnt mit einer Begrüßung, die sagt, dass eine KI spricht und das Gespräch mitgeschrieben
+wird. Fehlt das in einer eigenen Begrüßung, ergänzt agentruf es, und der Anrufer kann nicht
+hineinreden. Audio wird nicht aufgezeichnet. Verlauf und Zusammenfassung liegen im Konto und werden nach
+30 Tagen gelöscht.
+
 Anleitung: https://agentruf.de/anleitung/claude-code-telefon-mcp
 Datenschutz: https://agentruf.de/datenschutz
 Nutzungsbedingungen: https://agentruf.de/nutzungsbedingungen

@@ -3,9 +3,11 @@
 Deutsche Telefonnummern für KI-Agenten. Das Plugin bindet den MCP-Server von
 [agentruf](https://agentruf.de) ein und bringt eine kurze Anleitung für den Agenten mit.
 
-agentruf ist im Aufbau. Ist keine Nummer sofort frei, kommt ein Link: Dort lädst du Ausweis und
-Adressnachweis hoch (etwa 3 Minuten), dann läuft die Nummer auf deinen Namen. Sobald sie aktiv ist,
-kommt eine Mail.
+Am schnellsten geht es ganz ohne Einrichtung: Dein Agent öffnet
+`https://agentruf.de/start?vorwahl=0841&name=…&auftrag=…` (Betrieb und was der Telefonassistent tun
+soll, URL-kodiert). Du meldest dich mit E-Mail-Code an, lädst Ausweis und Adressnachweis hoch (etwa
+3 Minuten), dann läuft die Nummer auf deinen Namen. Sobald sie aktiv ist, kommt eine Mail, und nach
+jedem Anruf eine mit Zusammenfassung.
 
 ## Claude Code
 

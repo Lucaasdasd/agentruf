@@ -34,6 +34,19 @@ codex plugin marketplace add Lucaasdasd/agentruf
 Danach im Plugin-Verzeichnis den Marktplatz „agentruf“ wählen und das Plugin installieren. Die
 Anmeldung läuft wie bei Claude mit der E-Mail-Adresse. Das Codex-Plugin liegt im Ordner `openai/`, das Claude-Code-Plugin in `claude/`.
 
+## Claude Desktop, Cursor, Windsurf und andere
+
+Für Clients, die MCP-Server lokal starten, gibt es das npm-Paket [`agentruf-mcp`](mcp/) (eine Datei,
+keine Abhängigkeiten). Einmal anmelden, dann in die Client-Einstellungen eintragen:
+
+```bash
+npx -y agentruf-mcp login
+```
+
+```json
+{ "mcpServers": { "agentruf": { "command": "npx", "args": ["-y", "agentruf-mcp"] } } }
+```
+
 ## Was geht
 
 Telefon-Agent anlegen, deutsche Nummer holen, Anrufe mit Zusammenfassung und Verlauf ansehen.

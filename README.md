@@ -36,15 +36,18 @@ Anmeldung läuft wie bei Claude mit der E-Mail-Adresse. Das Codex-Plugin liegt i
 
 ## Claude Desktop, Cursor, Windsurf und andere
 
-Für Clients, die MCP-Server lokal starten, gibt es das npm-Paket [`agentruf-mcp`](mcp/) (eine Datei,
-keine Abhängigkeiten). Einmal anmelden, dann in die Client-Einstellungen eintragen:
+Für Clients, die MCP-Server lokal starten, liegt im Ordner [`mcp/`](mcp/) eine kleine Brücke (eine Datei,
+keine Abhängigkeiten, Node.js 18+). Repo klonen, einmal im Browser anmelden:
 
 ```bash
-npx -y agentruf-mcp login
+git clone https://github.com/Lucaasdasd/agentruf.git ~/agentruf
+node ~/agentruf/mcp/index.js login
 ```
 
+Dann in die Client-Einstellungen eintragen, mit vollem Pfad:
+
 ```json
-{ "mcpServers": { "agentruf": { "command": "npx", "args": ["-y", "agentruf-mcp"] } } }
+{ "mcpServers": { "agentruf": { "command": "node", "args": ["/Users/du/agentruf/mcp/index.js"] } } }
 ```
 
 ## Was geht

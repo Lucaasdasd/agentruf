@@ -377,7 +377,7 @@ async function forward(line) {
     if (isJsonRpc(data)) {
       emit(data);
     } else if (response.status === 401) {
-      fail(ids, "Not signed in to agentruf. Run `npx agentruf-mcp login` in a terminal, then restart your MCP client.");
+      fail(ids, `Not signed in to agentruf. Run \`node "${process.argv[1]}" login\` in a terminal, then restart your MCP client.`);
     } else if (!response.ok) {
       fail(ids, `agentruf answered with HTTP ${response.status}. ${text.slice(0, 300)}`.trim());
     }

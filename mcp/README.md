@@ -13,20 +13,25 @@ It signs you in once in the browser and then forwards every MCP message.
 
 ## Quick start
 
-1. Sign in once (opens the browser: email address, then a 6-digit code; a new address gets an account):
+You need Node.js 18 or newer and git.
+
+1. Get the code and sign in once (opens the browser: email address, then a 6-digit code; a new
+   address gets an account):
 
    ```bash
-   npx -y agentruf-mcp login
+   git clone https://github.com/Lucaasdasd/agentruf.git ~/agentruf
+   node ~/agentruf/mcp/index.js login
    ```
 
-2. Add the server to your MCP client:
+2. Add the server to your MCP client. Use the full path, because some clients don't expand `~`
+   (Windows: `C:\Users\you\agentruf\mcp\index.js`):
 
    ```json
    {
      "mcpServers": {
        "agentruf": {
-         "command": "npx",
-         "args": ["-y", "agentruf-mcp"]
+         "command": "node",
+         "args": ["/Users/you/agentruf/mcp/index.js"]
        }
      }
    }
@@ -35,8 +40,9 @@ It signs you in once in the browser and then forwards every MCP message.
 3. Ask your agent, for example: *"Set up a phone assistant for my hair salon in Ingolstadt that takes
    appointment requests."*
 
-Step 1 is optional: without it, the server opens the sign-in page on first use. Some clients give up
-waiting before you are done, so signing in first is the safer way.
+Signing in first is optional: without it, the server opens the sign-in page on first use. Some
+clients give up waiting before you are done, so signing in first is the safer way. To update, run
+`git -C ~/agentruf pull`.
 
 **Your client can connect to remote servers?** Then you don't need this package. Add the URL directly,
 for example in Claude Code:
@@ -81,9 +87,9 @@ premium-rate and service numbers are never called.
 ## Commands and settings
 
 ```text
-agentruf-mcp           run the MCP server (your MCP client starts this)
-agentruf-mcp login     sign in once in the browser and store the credentials
-agentruf-mcp logout    delete the stored credentials
+node index.js          run the MCP server (your MCP client starts this)
+node index.js login    sign in once in the browser and store the credentials
+node index.js logout   delete the stored credentials
 ```
 
 | Variable | Meaning |
@@ -94,7 +100,7 @@ agentruf-mcp logout    delete the stored credentials
 | `AGENTRUF_NO_BROWSER` | Print the sign-in link instead of opening the browser |
 
 The sign-in uses OAuth 2.1 with PKCE and a callback on `127.0.0.1`. The credentials file is only
-readable by your user (mode 600). Node.js 18 or newer is required.
+readable by your user (mode 600).
 
 ## Development
 
@@ -107,9 +113,10 @@ The tests run the bridge against a small fake server; they need no account and n
 ## Auf Deutsch
 
 `agentruf-mcp` verbindet KI-Clients, die MCP-Server lokal starten (Claude Desktop, Cursor, Windsurf,
-VS Code, Cline …), mit agentruf: deutsche Telefonnummern für KI-Agenten. Einmal anmelden mit
-`npx -y agentruf-mcp login` (E-Mail-Adresse, dann 6-stelliger Code; neue Adressen bekommen ein Konto
-mit 10 € Startguthaben), dann den Eintrag oben in die Client-Einstellungen kopieren. Danach kann dein
+VS Code, Cline …), mit agentruf: deutsche Telefonnummern für KI-Agenten. Repo klonen, einmal anmelden
+mit `node ~/agentruf/mcp/index.js login` (E-Mail-Adresse, dann 6-stelliger Code; neue Adressen bekommen
+ein Konto mit 10 € Startguthaben), dann den Eintrag oben mit dem vollen Pfad in die Client-Einstellungen
+kopieren. Danach kann dein
 Agent Telefon-Agenten anlegen, eine Nummer auf deinen Namen beantragen und Anrufe mit Zusammenfassung
 lesen. Anleitung: [agentruf.de/anleitung/claude-code-telefon-mcp](https://agentruf.de/anleitung/claude-code-telefon-mcp).
 

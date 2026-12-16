@@ -1,0 +1,44 @@
+{
+  "name": "agentruf-mcp",
+  "version": "1.0.0",
+  "description": "German phone numbers for AI agents: MCP server for German-speaking phone agents, local numbers and call summaries.",
+  "mcpName": "de.agentruf/agentruf",
+  "type": "module",
+  "bin": {
+    "agentruf-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "phone",
+    "telephony",
+    "voice-agent",
+    "phone-number",
+    "germany",
+    "german",
+    "ai-agent"
+  ],
+  "homepage": "https://agentruf.de",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lucaasdasd/agentruf.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "email": "luca@agentruf.de"
+  },
+  "author": "Luca Wild (agentruf) <luca@agentruf.de>",
+  "license": "MIT"
+}
